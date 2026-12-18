@@ -131,7 +131,7 @@ if(!calm){let w=0,n=ROLES[0].length,back=true;const el=$('#typed'),tick=()=>{let
 $('#copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('bmaheshreddy985@gmail.com');b.textContent='Email copied'}catch{b.textContent='Copy the address above'}setTimeout(()=>b.textContent='Copy email',2200)};
 
 /* ---------- 3D chip ---------- */
-let G=null;try{G=new THREE.WebGLRenderer({canvas:$('#gl'),antialias:true,powerPreference:'high-performance'})}catch(e){$('#gl').style.display='none'}
+let G=null;try{G=new THREE.WebGLRenderer({canvas:$('#gl'),antialias:true,powerPreference:'high-performance'})}catch(e){$('#gl').style.cssText='background:url(chip.webp) center/cover;opacity:.75'}
 if(!G){addEventListener('scroll',read,{passive:true});read()}else{
 let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
 G.outputEncoding=THREE.sRGBEncoding;G.toneMapping=THREE.ACESFilmicToneMapping;G.toneMappingExposure=1.05;
